@@ -1,0 +1,19 @@
+nav ul{
+    list-style: none;
+    display: flex;
+}
+ul li{
+    margin-left: 5px;
+    padding: 8px 5px;
+    transition: .5s;
+}
+nav ul li a{
+    text-decoration: none;
+    list-style: none;
+    margin: 3px;
+}
+ul li:hover{
+    color: beige;
+    background-color: rgb(197, 194, 190);
+    cursor:pointer;
+}
